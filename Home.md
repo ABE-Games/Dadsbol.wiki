@@ -9,7 +9,7 @@
 
 --- 
 
-[Documentation]() • [Report a Bug](https://github.com/ABE-Games/Dadsbol/issues)
+[Documentation](https://github.com/ABE-Games/Dadsbol/wiki/Documentation) • [Report a Bug](https://github.com/ABE-Games/Dadsbol/issues)
 
 ## 📜 **Overview**
 
